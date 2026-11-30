@@ -1,0 +1,16 @@
+﻿<Window x:Class="Ejercicio9.VentanaLabel"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Ejercicio 9" Height="250" Width="400">
+	<Label HorizontalAlignment="Center" VerticalAlignment="Center">
+		<StackPanel>
+			<StackPanel Orientation="Horizontal">
+				<Image Source="Resources/icono.ico" Width="32" Height="32"
+                       Margin="0,0,10,0"/>
+				<TextBlock Text="Información de contacto" FontSize="16"
+                           VerticalAlignment="Center"/>
+			</StackPanel>
+			<Button Content="Contactar" Margin="0,10,0,0" Click="Button_Click"/>
+		</StackPanel>
+	</Label>
+</Window>

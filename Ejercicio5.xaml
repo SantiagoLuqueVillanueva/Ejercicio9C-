@@ -1,0 +1,10 @@
+﻿<Window x:Class="Ejercicio9.Ejercicio5"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Ejercicio 5" Height="250" Width="350">
+	<TextBlock Margin="10" VerticalAlignment="Center" HorizontalAlignment="Center">
+        Visita
+        <Hyperlink NavigateUri="https://www.google.com"
+                   RequestNavigate="Hyperlink_RequestNavigate">Google</Hyperlink>
+	</TextBlock>
+</Window>
